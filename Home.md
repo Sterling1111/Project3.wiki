@@ -1,8 +1,5 @@
-Group 2
+# Cornucopia, Group 2, Project 3
 
-Project 3
-
-Cornucopia
 
 
 
