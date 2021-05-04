@@ -3,6 +3,11 @@
 Scrum Board Screen Shot 1
 <img width="1412" alt="Screen Shot 2021-05-04 at 5 06 51 AM" src="https://user-images.githubusercontent.com/78618650/117001367-1d818a00-ac97-11eb-849c-c3e6a99f5506.png">
 
+Staand Up Meeting
+https://user-images.githubusercontent.com/78618650/117008591-be744300-ac9f-11eb-9e86-4673b13c2b32.mp4
+
+
+
 
 Scrum Board Screen Shot 2
 <img width="1271" alt="Screen Shot 2021-05-04 at 5 07 04 AM" src="https://user-images.githubusercontent.com/78618650/117001663-781ae600-ac97-11eb-9486-fe7d8be2757f.png">
