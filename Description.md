@@ -1,5 +1,4 @@
-Previous Description:https://drive.google.com/file/d/1UAf2_a39yWVSeoqq049U2UPDtDTBhQwG/view
-
+[Design Document P1](https://drive.google.com/file/d/1UAf2_a39yWVSeoqq049U2UPDtDTBhQwG/view)
 
 Cornucopia is a health focused application aimed at guiding and improving people’s health. We have designed the app with a vision of simplicity to make it accessible to anyone who is looking to track their macro-nutrition. Yet the app provides great interfaces for users to have a clear understanding of their health trends.
 
