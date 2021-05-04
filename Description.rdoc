@@ -20,3 +20,5 @@ The "Search" page is great for people on the go. On the "Search" page there is a
 
 The "Me" page is still a work in progress. This page will be our biggest upgrade for Cornucopia 2.0. Currently the page is empty but you can sign out by tapping the hamburger icon and tapping "Sign Out". You can also log food from here by pressing the "+" button. In our next upgrade we will have it ask for the users, weight, height, age, activity levels, lifestyle (vegan, vegetarian, keto, etc...), and goals. The "Me" page will display eating trends, the users basal metabolic rate, and the users body mass index. 
 
+
+<img width="414" alt="Screen Shot 2021-05-04 at 4 59 21 AM" src="https://user-images.githubusercontent.com/78618650/117000260-aac3df00-ac95-11eb-9417-6bd3a4be3074.png">
